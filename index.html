@@ -5,7 +5,13 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>vCard - Portofolio Pribadi</title>
+  <title>Fauzan Putra Septyawan | Portofolio Wartawan & Web</title>
+
+  <!--
+    - meta tags
+  -->
+  <meta name="description" content="Portofolio resmi Fauzan Putra Septyawan - Wartawan, Penulis Konten, dan Web Enthusiast asal Bogor, Indonesia.">
+  <meta name="author" content="Fauzan Putra Septyawan">
 
   <!--
     - favicon
@@ -22,7 +28,7 @@
   -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -30,13 +36,11 @@
   <!--
     - #MAIN
   -->
-    
   <main>
 
     <!--
       - #SIDEBAR
     -->
-
     <aside class="sidebar" data-sidebar>
 
       <div class="sidebar-info">
@@ -47,13 +51,11 @@
 
         <div class="info-content">
           <h1 class="name" title="Fauzan Putra Septyawan">Fauzan Putra Septyawan</h1>
-
-          <p class="title">Wartawan</p>
+          <p class="title">Wartawan & Penulis</p>
         </div>
 
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Tampilkan Kontak</span>
-
+        <button class="info_more-btn" data-sidebar-btn aria-label="Tampilkan info kontak">
+          <span data-sidebar-btn-text>Tampilkan Kontak</span>
           <ion-icon name="chevron-down"></ion-icon>
         </button>
 
@@ -66,59 +68,43 @@
         <ul class="contacts-list">
 
           <li class="contact-item">
-
             <div class="icon-box">
               <ion-icon name="mail-outline"></ion-icon>
             </div>
-
             <div class="contact-info">
               <p class="contact-title">Email</p>
-
               <a href="mailto:faauzanps@gmail.com" class="contact-link">faauzanps@gmail.com</a>
             </div>
-
           </li>
 
           <li class="contact-item">
-
             <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
+              <ion-icon name="logo-whatsapp"></ion-icon>
             </div>
-
             <div class="contact-info">
-              <p class="contact-title">Telepon</p>
-
-              <a href="wa.me/+6288809079008" class="contact-link">+62 888-090-79008</a>
+              <p class="contact-title">WhatsApp / Telepon</p>
+              <a href="https://wa.me/6288809079008" target="_blank" rel="noopener noreferrer" class="contact-link">+62 888-090-79008</a>
             </div>
-
           </li>
 
           <li class="contact-item">
-
             <div class="icon-box">
               <ion-icon name="calendar-outline"></ion-icon>
             </div>
-
             <div class="contact-info">
               <p class="contact-title">Tanggal Lahir</p>
-
               <time datetime="2004-09-27">Bogor, 27 September 2004</time>
             </div>
-
           </li>
 
           <li class="contact-item">
-
             <div class="icon-box">
               <ion-icon name="location-outline"></ion-icon>
             </div>
-
             <div class="contact-info">
               <p class="contact-title">Lokasi</p>
-
               <address>Bogor, Jawa Barat, Indonesia</address>
             </div>
-
           </li>
 
         </ul>
@@ -128,20 +114,26 @@
         <ul class="social-list">
 
           <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-facebook"></ion-icon>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+              <ion-icon name="logo-instagram"></ion-icon>
             </a>
           </li>
 
           <li class="social-item">
-            <a href="#" class="social-link">
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Twitter / X">
               <ion-icon name="logo-twitter"></ion-icon>
             </a>
           </li>
 
           <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
+            <a href="https://wa.me/6288809079008" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="WhatsApp">
+              <ion-icon name="logo-whatsapp"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+              <ion-icon name="logo-github"></ion-icon>
             </a>
           </li>
 
@@ -158,35 +150,25 @@
     <!--
       - #main-content
     -->
-
     <div class="main-content">
 
       <!--
         - #NAVBAR
       -->
-
       <nav class="navbar">
 
         <ul class="navbar-list">
 
           <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>Tentang</button>
+            <a href="#tentang" class="navbar-link active" data-nav-link="tentang">Tentang</a>
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
+            <a href="#resume" class="navbar-link" data-nav-link="resume">Resume</a>
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portofolio</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Blog</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Kontak</button>
+            <a href="#portofolio" class="navbar-link" data-nav-link="portofolio">Portofolio</a>
           </li>
 
         </ul>
@@ -198,10 +180,9 @@
 
 
       <!--
-        - #ABOUT
+        - #ABOUT / TENTANG
       -->
-
-      <article class="about  active" data-page="tentang">
+      <article class="about active" data-page="tentang" id="tentang">
 
         <header>
           <h2 class="h2 article-title">Tentang Saya</h2>
@@ -209,19 +190,29 @@
 
         <section class="about-text">
           <p>
-            Saya seorang Direktur Kreatif dan Desainer UI/UX dari Sydney, Australia, yang bekerja di bidang pengembangan web dan media cetak. Saya senang mengubah masalah yang rumit menjadi desain yang sederhana, indah, dan intuitif.
+            Halo! Saya <strong>Fauzan Putra Septyawan</strong>, seorang wartawan muda dan praktisi media asal Bogor, Indonesia. Saya berfokus pada penulisan berita, liputan investigatif, riset fakta, dan jurnalisme berimbang.
           </p>
 
           <p>
-            Tugas saya adalah membangun situs web Anda agar berfungsi dengan baik dan ramah pengguna, namun tetap menarik. Selain itu, saya menambahkan sentuhan personal pada produk Anda dan memastikan tampilannya memikat serta mudah digunakan. Tujuan saya adalah menyampaikan pesan dan identitas Anda dengan cara yang paling kreatif. Saya telah membuat desain web untuk berbagai perusahaan ternama.
+            Selain berkecimpung dalam dunia jurnalistik, saya memiliki ketertarikan mendalam pada teknologi informasi, produksi konten multimedia, fotografi jurnalistik, serta pengembangan web modern. Saya percaya bahwa setiap informasi harus disampaikan secara akurat, lugas, dan beretika agar memberi dampak positif bagi masyarakat.
           </p>
+
+          <div class="about-btn-group">
+            <a href="https://wa.me/6288809079008" target="_blank" rel="noopener noreferrer" class="btn-primary">
+              <ion-icon name="mail-outline"></ion-icon>
+              <span>Hubungi Saya</span>
+            </a>
+            <a href="#portofolio" class="btn-secondary">
+              <ion-icon name="grid-outline"></ion-icon>
+              <span>Lihat Portofolio</span>
+            </a>
+          </div>
         </section>
 
 
         <!--
           - service
         -->
-
         <section class="service">
 
           <h3 class="h3 service-title">Yang Saya Kerjakan</h3>
@@ -229,67 +220,55 @@
           <ul class="service-list">
 
             <li class="service-item">
-
               <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg" alt="Tulisan" width="40">
+                <img src="./assets/images/icon-design.svg" alt="Tulisan & Jurnalistik" width="40">
               </div>
 
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Tulisan</h4>
-
+                <h4 class="h4 service-item-title">Tulisan & Jurnalistik</h4>
                 <p class="service-item-text">
-                  Desain paling modern dan berkualitas tinggi yang dibuat pada tingkat profesional.
+                  Penulisan artikel berita, liputan mendalam, opini, dan karya jurnalistik yang tajam, faktual, dan terverifikasi.
                 </p>
               </div>
-
             </li>
 
             <li class="service-item">
-
               <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Edit Video" width="40">
+                <img src="./assets/images/icon-dev.svg" alt="Edit Video & Multimedia" width="40">
               </div>
 
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Edit Video</h4>
-
+                <h4 class="h4 service-item-title">Edit Video & Multimedia</h4>
                 <p class="service-item-text">
-                  Pengembangan situs berkualitas tinggi pada tingkat profesional.
+                  Penyuntingan video berita, liputan audio-visual, dan konten multimedia digital yang dinamis dan informatif.
                 </p>
               </div>
-
             </li>
 
             <li class="service-item">
-
               <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="Fotografi" width="40">
+                <img src="./assets/images/icon-photo.svg" alt="Fotografi & Dokumentasi" width="40">
               </div>
 
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Fotografi</h4>
-
+                <h4 class="h4 service-item-title">Fotografi & Dokumentasi</h4>
                 <p class="service-item-text">
-                  Pengembangan aplikasi profesional untuk iOS dan Android.
+                  Dokumentasi visual jurnalistik, liputan peristiwa, dan visual storytelling dengan ketajaman estetika profesional.
                 </p>
               </div>
-
             </li>
 
             <li class="service-item">
-
               <div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="Pengembang Web" width="40">
+                <img src="./assets/images/icon-app.svg" alt="Pengembangan Web" width="40">
               </div>
 
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Pengembang Web</h4>
-
+                <h4 class="h4 service-item-title">Pengembangan Web</h4>
                 <p class="service-item-text">
-                  Saya menghasilkan foto berkualitas tinggi dari berbagai kategori pada tingkat profesional.
+                  Pembuatan dan pemeliharaan website portal berita, portofolio pribadi, dan laman informasi yang responsif dan cepat.
                 </p>
               </div>
-
             </li>
 
           </ul>
@@ -305,8 +284,7 @@
       <!--
         - #RESUME
       -->
-
-      <article class="resume" data-page="resume">
+      <article class="resume" data-page="resume" id="resume">
 
         <header>
           <h2 class="h2 article-title">Resume</h2>
@@ -318,34 +296,25 @@
             <div class="icon-box">
               <ion-icon name="book-outline"></ion-icon>
             </div>
-
             <h3 class="h3">Pendidikan</h3>
           </div>
 
           <ol class="timeline-list">
 
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">SMK Negeri 1 Ciomas</h4>
-
-              <span>2020 — 2022</span>
-
+              <h4 class="h4 timeline-item-title">Universitas Pakuan</h4>
+              <span>2022 — 2026</span>
               <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et quas molestias exceptur.
+                Menempuh studi sarjana di bidang Ilmu Komunikasi / Jurnalistik. Aktif dalam riset komunikasi massa, teknik peliputan berita, dan publikasi media mahasiswa.
               </p>
-
             </li>
 
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Universitas Pakuan</h4>
-
-              <span>2022 — 2026</span>
-
+              <h4 class="h4 timeline-item-title">SMK Negeri 1 Ciomas</h4>
+              <span>2020 — 2022</span>
               <p class="timeline-text">
-                Ratione voluptatem sequi nesciunt, facere quisquams facere menda ossimus, mnis voluptas assumenda est omnis..
+                Menempuh pendidikan kejuruan bidang teknologi informasi dan komunikasi, memperkuat pemahaman dasar komputer, jaringan, dan produksi multimedia.
               </p>
-
             </li>
 
           </ol>
@@ -356,48 +325,35 @@
 
           <div class="title-wrapper">
             <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
+              <ion-icon name="briefcase-outline"></ion-icon>
             </div>
-
             <h3 class="h3">Pengalaman</h3>
           </div>
 
           <ol class="timeline-list">
 
             <li class="timeline-item">
-
               <h4 class="h4 timeline-item-title">Pakar Online</h4>
-
-              <span>2025</span>
-
+              <span>2024 — Sekarang</span>
               <p class="timeline-text">
-                Nemo enim ipsam voluptatem blanditiis praesentium voluptum delenit atque corrupti, quos dolores et qvuas molestias exceptur.
+                Bertindak sebagai wartawan dan kontributor berita, melakukan peliputan langsung lapangan, wawancara narasumber, serta menyusun berita harian terkini.
               </p>
-
             </li>
 
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Atmos</h4>
-
-              <span>2013 — 2015</span>
-
+              <h4 class="h4 timeline-item-title">Atmos Media</h4>
+              <span>2023 — 2024</span>
               <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et quas molestias exceptur.
+                Reporter dan kurator konten, bertugas menyusun artikel opini, ulasan feature, dan dokumentasi visual peristiwa lokal.
               </p>
-
             </li>
 
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Desainer Web</h4>
-
-              <span>2010 — 2013</span>
-
+              <h4 class="h4 timeline-item-title">Penulis Lepas & Dokumentasi Media</h4>
+              <span>2022 — 2023</span>
               <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et quas molestias exceptur.
+                Menulis artikel ulasan, liputan kegiatan komunitas, serta membantu pengelolaan media publikasi daring dan dokumentasi acara.
               </p>
-
             </li>
 
           </ol>
@@ -411,55 +367,53 @@
           <ul class="skills-list content-card">
 
             <li class="skills-item">
-
               <div class="title-wrapper">
-                <h5 class="h5">Desain Web</h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Desain Grafis</h5>
-                <data value="70">70%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Branding</h5>
+                <h5 class="h5">Jurnalistik & Penulisan Berita</h5>
                 <data value="90">90%</data>
               </div>
-
               <div class="skill-progress-bg">
                 <div class="skill-progress-fill" style="width: 90%;"></div>
               </div>
-
             </li>
 
             <li class="skills-item">
-
               <div class="title-wrapper">
-                <h5 class="h5">WordPress</h5>
-                <data value="50">50%</data>
+                <h5 class="h5">Fotografi Jurnalistik</h5>
+                <data value="85">85%</data>
               </div>
-
               <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 50%;"></div>
+                <div class="skill-progress-fill" style="width: 85%;"></div>
               </div>
+            </li>
 
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Penyuntingan Video & Audio-Visual</h5>
+                <data value="80">80%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Desain Grafis & Layout Media</h5>
+                <data value="75">75%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 75%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Pengembangan Web & WordPress</h5>
+                <data value="70">70%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 70%;"></div>
+              </div>
             </li>
 
           </ul>
@@ -473,10 +427,9 @@
 
 
       <!--
-        - #PORTFOLIO
+        - #PORTFOLIO / PORTOFOLIO
       -->
-
-      <article class="portfolio" data-page="portofolio">
+      <article class="portfolio" data-page="portofolio" id="portofolio">
 
         <header>
           <h2 class="h2 article-title">Portofolio</h2>
@@ -484,260 +437,374 @@
 
         <section class="projects">
 
+          <!-- Desktop filter buttons -->
           <ul class="filter-list">
 
             <li class="filter-item">
-              <button class="active" data-filter-btn>Semua</button>
+              <button class="active" data-filter-btn="semua">Semua</button>
             </li>
 
             <li class="filter-item">
-              <button data-filter-btn>Desain Web</button>
+              <button data-filter-btn="penulisan">Penulisan</button>
             </li>
 
             <li class="filter-item">
-              <button data-filter-btn>Aplikasi</button>
+              <button data-filter-btn="pengembangan web">Pengembangan Web</button>
             </li>
 
             <li class="filter-item">
-              <button data-filter-btn>Pengembangan Web</button>
+              <button data-filter-btn="videografi">Videografi</button>
             </li>
 
             <li class="filter-item">
-              <button data-filter-btn>Penulisan</button>
+              <button data-filter-btn="fotografi">Fotografi</button>
             </li>
 
           </ul>
 
+          <!-- Mobile filter dropdown -->
           <div class="filter-select-box">
 
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Pilih kategori</div>
-
+            <button class="filter-select" data-select aria-label="Pilih kategori filter">
+              <div class="select-value" data-select-value>Semua</div>
               <div class="select-icon">
                 <ion-icon name="chevron-down"></ion-icon>
               </div>
-
             </button>
 
             <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>Semua</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Desain Web</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Aplikasi</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Pengembangan Web</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Penulisan</button>
-              </li>
-
+              <li class="select-item"><button data-select-item="semua">Semua</button></li>
+              <li class="select-item"><button data-select-item="penulisan">Penulisan</button></li>
+              <li class="select-item"><button data-select-item="pengembangan web">Pengembangan Web</button></li>
+              <li class="select-item"><button data-select-item="videografi">Videografi</button></li>
+              <li class="select-item"><button data-select-item="fotografi">Fotografi</button></li>
             </ul>
 
           </div>
 
+          <!-- Projects grid -->
           <ul class="project-list">
 
-            <li class="project-item  active" data-filter-item data-category="pengembangan web">
-              <a href="#">
+            <!-- 9 Artikel Pakar -->
+            <li class="project-item active" data-filter-item data-category="penulisan">
+              <a href="#detail-project" data-project-link
+                 data-title="Detik-detik Longsor Sebabkan Pemancing Hilang: Sempat Diingatkan Tapi Tak Dihiraukan"
+                 data-category="Penulisan"
+                 data-img="./assets/images/project-1.png"
+                 data-url="https://pakuanraya.com/detik-detik-longsor-sebabkan-pemancing-hilang-sempat-diingatkan-tapi-tak-dihiraukan/"
+                 data-text="Liputan lapangan peristiwa bencana longsor di Kampung Ciletuh, Kecamatan Megamendung, Kabupaten Bogor (9 Juli 2025) yang dipublikasikan di Pakar Online.">
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-
-                  <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Katulistrik Website</h3>
-
-                <p class="project-category">Pengembangan Web</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="penulisan">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-2.png" alt="orizon" loading="lazy">
+                  <img src="./assets/images/project-1.png" alt="Artikel Pakar 1 - Longsor di Megamendung" loading="lazy">
                 </figure>
 
                 <h3 class="project-title">Artikel Pakar 1</h3>
-
                 <p class="project-category">Penulisan</p>
-
               </a>
             </li>
 
-            <li class="project-item  active" data-filter-item data-category="penulisan">
-              <a href="#">
+            <li class="project-item active" data-filter-item data-category="penulisan">
+              <a href="#detail-project" data-project-link
+                 data-title="Diskanak Layani Cek Kesehatan Hewan Gratis di Ciomas"
+                 data-category="Penulisan"
+                 data-img="./assets/images/project-2.png"
+                 data-url="https://pakuanraya.com/diskanak-layani-cek-kesehatan-hewan-gratis-di-ciomas/"
+                 data-text="Liputan kegiatan bakti sosial pelayanan kesehatan hewan dan vaksinasi rabies gratis oleh Diskanak Kabupaten Bogor di Kecamatan Ciomas (10 Juli 2025), dipublikasikan di Pakar Online.">
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-
-                  <img src="./assets/images/project-3.jpg" alt="fundo" loading="lazy">
+                  <img src="./assets/images/project-2.png" alt="Artikel Pakar 2 - Cek Kesehatan Hewan Ciomas" loading="lazy">
                 </figure>
 
                 <h3 class="project-title">Artikel Pakar 2</h3>
-
                 <p class="project-category">Penulisan</p>
-
               </a>
             </li>
 
-            <li class="project-item  active" data-filter-item data-category="penulisan">
-              <a href="#">
+            <li class="project-item active" data-filter-item data-category="penulisan">
+              <a href="#detail-project" data-project-link
+                 data-title="Kampoeng Salaka: Wisata yang Mulai Meredup dan Asa Warga Jadi Harapan"
+                 data-category="Penulisan"
+                 data-img="./assets/images/project-3.png"
+                 data-url="https://pakuanraya.com/kampoeng-salaka-wisata-yang-mulai-meredup-dan-asa-warga-jadi-harapan/"
+                 data-text="Laporan feature mengenai kondisi wisata Kampoeng Salaka di Tamansari, Kabupaten Bogor serta harapan warga sekitar (18 Juli 2025), dipublikasikan di Pakar Online.">
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
+                  <img src="./assets/images/project-3.png" alt="Artikel Pakar 3 - Kampoeng Salaka Tamansari" loading="lazy">
+                </figure>
 
-                  <img src="./assets/images/project-4.png" alt="Buku 1" loading="lazy">
+                <h3 class="project-title">Artikel Pakar 3</h3>
+                <p class="project-category">Penulisan</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="penulisan">
+              <a href="#detail-project" data-project-link
+                 data-title="Resmi Gantikan Rio, Kapolres Bogor Minta Jajarannya Komitmen Jaga Kamtibmas"
+                 data-category="Penulisan"
+                 data-img="./assets/images/project-4.png"
+                 data-url="https://pakuanraya.com/resmi-gantikan-rio-kapolres-bogor-minta-jajarannya-komitmen-jaga-kamtibmas/"
+                 data-text="Liputan serah terima jabatan Kapolres Bogor di Cibinong terkait komitmen menjaga keamanan dan ketertiban masyarakat (22 Juli 2025), dipublikasikan di Pakar Online.">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-4.png" alt="Artikel Pakar 4 - Kapolres Bogor" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Artikel Pakar 4</h3>
+                <p class="project-category">Penulisan</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="penulisan">
+              <a href="#detail-project" data-project-link
+                 data-title="Pemcam Ciomas Harap KMP Jadi Soko Guru Ekonomi Desa"
+                 data-category="Penulisan"
+                 data-img="./assets/images/project-5.png"
+                 data-url="https://pakuanraya.com/pemcam-ciomas-harap-kmp-jadi-soko-guru-ekonomi-desa/"
+                 data-text="Wawancara bersama Camat Ciomas mengenai dukungan terhadap program Koperasi Merah Putih untuk penguatan ekonomi desa (31 Juli 2025), dipublikasikan di Pakar Online.">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-5.png" alt="Artikel Pakar 5 - Pemcam Ciomas KMP" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Artikel Pakar 5</h3>
+                <p class="project-category">Penulisan</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="penulisan">
+              <a href="#detail-project" data-project-link
+                 data-title="Penjual Bendera Merah Putih di Bogor Lebih Terdampak Penjualan Online Ketimbang Fenomena One Piece"
+                 data-category="Penulisan"
+                 data-img="./assets/images/project-6.png"
+                 data-url="https://pakuanraya.com/penjual-bendera-merah-putih-di-bogor-lebih-terdampak-penjualan-online-ketimbang-fenomena-one-piece/"
+                 data-text="Liputan kondisi pedagang bendera dan pernak-pernik HUT ke-80 RI di Bogor menghadapi persaingan penjualan daring (7 Agustus 2025), dipublikasikan di Pakar Online.">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-6.png" alt="Artikel Pakar 6 - Penjual Bendera Bogor" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Artikel Pakar 6</h3>
+                <p class="project-category">Penulisan</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="penulisan">
+              <a href="#detail-project" data-project-link
+                 data-title="Warga Cibinong Antusias Ikuti Donor Darah pada Rangkaian HUT ke-80 RI"
+                 data-category="Penulisan"
+                 data-img="./assets/images/project-7.png"
+                 data-url="https://pakuanraya.com/warga-cibinong-antusias-ikuti-donor-darah-pada-rangkaian-hut-ke-80-ri/"
+                 data-text="Liputan kegiatan donor darah warga Kecamatan Cibinong dalam rangka perayaan HUT ke-80 Kemerdekaan RI (13 Agustus 2025), dipublikasikan di Pakar Online.">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-7.png" alt="Artikel Pakar 7 - Donor Darah Cibinong" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Artikel Pakar 7</h3>
+                <p class="project-category">Penulisan</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="penulisan">
+              <a href="#detail-project" data-project-link
+                 data-title="Kirab Merah Putih di Kabupaten Bogor, Momen Mengenang Pahlawan Jelang HUT RI"
+                 data-category="Penulisan"
+                 data-img="./assets/images/project-8.png"
+                 data-url="https://pakuanraya.com/kirab-merah-putih-di-kabupaten-bogor-momen-mengenang-pahlawan-jelang-hut-ri/"
+                 data-text="Liputan kegiatan Kirab Bendera Merah Putih oleh Pemerintah Kabupaten Bogor menjelang peringatan HUT RI (14 Agustus 2025), dipublikasikan di Pakar Online.">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-8.png" alt="Artikel Pakar 8 - Kirab Merah Putih Bogor" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Artikel Pakar 8</h3>
+                <p class="project-category">Penulisan</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="penulisan">
+              <a href="#detail-project" data-project-link
+                 data-title="Bupati Bogor Sampaikan Semangat Perjuangan Saat Pimpin Upacara Peringatan HUT ke-80 RI"
+                 data-category="Penulisan"
+                 data-img="./assets/images/project-9.png"
+                 data-url="https://pakuanraya.com/bupati-bogor-sampaikan-semangat-perjuangan-saat-pimpin-upacara-peringatan-hut-ke-80-ri/"
+                 data-text="Liputan upacara peringatan Hari Ulang Tahun ke-80 RI di Lapangan Tegar Beriman, Cibinong, Kabupaten Bogor (17 Agustus 2025), dipublikasikan di Pakar Online.">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-9.png" alt="Artikel Pakar 9 - Upacara HUT RI Bogor" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Artikel Pakar 9</h3>
+                <p class="project-category">Penulisan</p>
+              </a>
+            </li>
+
+            <!-- 2 Buku -->
+            <li class="project-item active" data-filter-item data-category="penulisan">
+              <a href="#detail-project" data-project-link
+                 data-title="Buku Antologi Liputan 1"
+                 data-category="Penulisan"
+                 data-img="./assets/images/project-4.png"
+                 data-text="Kompilasi karya esai jurnalistik dan catatan perjalanan liputan, merangkum cerita inspiratif masyarakat dan dinamika sosial kedaerahan.">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-4.png" alt="Buku Antologi Liputan 1" loading="lazy">
                 </figure>
 
                 <h3 class="project-title">Buku 1</h3>
-
                 <p class="project-category">Penulisan</p>
-
               </a>
             </li>
 
-            <li class="project-item  active" data-filter-item data-category="penulisan">
-              <a href="#">
+            <li class="project-item active" data-filter-item data-category="penulisan">
+              <a href="#detail-project" data-project-link
+                 data-title="Buku Liputan Khusus 2"
+                 data-category="Penulisan"
+                 data-img="./assets/images/project-5.png"
+                 data-text="Publikasi laporan tematik khusus mengenai lingkungan hidup dan kearifan lokal yang disusun melalui riset data dan observasi lapangan intensif.">
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-
-                  <img src="./assets/images/project-5.png" alt="dsm." loading="lazy">
+                  <img src="./assets/images/project-5.png" alt="Buku Liputan Khusus 2" loading="lazy">
                 </figure>
 
                 <h3 class="project-title">Buku 2</h3>
-
                 <p class="project-category">Penulisan</p>
-
               </a>
             </li>
 
-          </ul>
+            <!-- 2 Video -->
+            <li class="project-item active" data-filter-item data-category="videografi">
+              <a href="#detail-project" data-project-link
+                 data-title="Video Investigasi Jamur Psylocibin"
+                 data-category="Videografer & Editor"
+                 data-img="./assets/images/project-10.png"
+                 data-text="Liputan video investigasi mendalam mengenai fenomena jamur psilocybin, mulai dari pengambilan gambar di lapangan hingga penyuntingan audio-visual.">
 
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
-      <article class="blog" data-page="blog">
-
-        <header>
-          <h2 class="h2 article-title">Blog</h2>
-        </header>
-
-        <section class="blog-posts">
-
-          <ul class="blog-posts-list">
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-1.jpg" alt="Konferensi Desain Tahun 2022" loading="lazy">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-10.png" alt="Video Investigasi Jamur Psycolibin" loading="lazy">
                 </figure>
 
-                <div class="blog-content">
+                <h3 class="project-title">Video Investigasi Jamur Psycolibin</h3>
+                <p class="project-category">Videografer dan Editor</p>
+              </a>
+            </li>
 
-                  <div class="blog-meta">
-                    <p class="blog-category">Desain</p>
+            <li class="project-item active" data-filter-item data-category="videografi">
+              <a href="#detail-project" data-project-link
+                 data-title="Teaser Liputan Investigasi"
+                 data-category="Editor & Videografer"
+                 data-img="./assets/images/project-12.png"
+                 data-text="Penyuntingan video teaser dari liputan investigasi dengan format video pendek.">
 
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">23 Februari 2022</time>
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
                   </div>
+                  <img src="./assets/images/project-12.png" alt="Teaser Liputan Investigasi" loading="lazy">
+                </figure>
 
-                  <h3 class="h3 blog-item-title">Konferensi Desain Tahun 2022</h3>
+                <h3 class="project-title">Teaser Liputan Investigasi</h3>
+                <p class="project-category">Editor & Videografer</p>
+              </a>
+            </li>
 
-                  <p class="blog-text">
-                    Penjelasan lengkap dan terstruktur mengenai tren serta visi desain masa depan.
-                  </p>
+            <!-- 2 Website -->
+            <li class="project-item active" data-filter-item data-category="pengembangan web">
+              <a href="#detail-project" data-project-link
+                 data-title="Katulistrik Website"
+                 data-category="Pengembangan Web"
+                 data-img="./assets/images/project-11.jpeg"
+                 data-text="Pengembangan situs resmi dan portal informasi energi baru terbarukan Katulistrik. Dibangun dengan fokus pada performa cepat, antarmuka responsif ramah pengguna, dan arsitektur data terstruktur.">
 
-                </div>
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-11.jpeg" alt="Katulistrik Website" loading="lazy">
+                </figure>
 
+                <h3 class="project-title">Katulistrik Website</h3>
+                <p class="project-category">Pengembangan Web</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="pengembangan web">
+              <a href="#detail-project" data-project-link
+                 data-title="Blog Pribadi"
+                 data-category="Pengembangan Web"
+                 data-img="./assets/images/project-7.png"
+                 data-text="Pengembangan situs web blog pribadi dengan sistem navigasi terpadu, kemudahan unggah artikel, dan integrasi media sosial.">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-7.png" alt="Blog Pribadi" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Blog Pribadi</h3>
+                <p class="project-category">Pengembangan Web</p>
+              </a>
+            </li>
+
+            <!-- 1 Fotografi (Akun Instagram) -->
+            <li class="project-item active" data-filter-item data-category="fotografi">
+              <a href="https://instagram.com" data-project-link
+                 data-title="Fotografi Jurnalistik &amp; Dokumentasi (Instagram)"
+                 data-category="Fotografi"
+                 data-img="./assets/images/project-8.png"
+                 data-url="https://instagram.com"
+                 data-text="Koleksi foto jurnalistik human interest, liputan peristiwa, dan dokumentasi visual yang dipublikasikan melalui akun Instagram pribadi.">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-8.png" alt="Fotografi Jurnalistik Instagram" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Fotografi (Akun Instagram)</h3>
+                <p class="project-category">Fotografi</p>
               </a>
             </li>
 
           </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="kontak">
-
-        <header>
-          <h2 class="h2 article-title">Kontak</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d199666.5651251294!2d-121.58334177520186!3d38.56165006739519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809ac672b28397f9%3A0x921f6aaa74197fdb!2sSacramento%2C%20CA%2C%20USA!5e0!3m2!1sen!2sbd!4v1647608789441!5m2!1sen!2sbd"
-              width="400" height="300" loading="lazy"></iframe>
-          </figure>
-        </section>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Formulir Kontak</h3>
-
-          <form action="#" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Nama lengkap" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Alamat email" required data-form-input>
-            </div>
-
-            <textarea name="message" class="form-input" placeholder="Pesan Anda" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Kirim Pesan</span>
-            </button>
-
-          </form>
 
         </section>
 
@@ -748,6 +815,54 @@
   </main>
 
 
+
+
+  <!--
+    - #MODAL POPUP (Untuk Portofolio Detail)
+  -->
+  <div class="modal-container" data-modal-container>
+
+    <div class="overlay" data-overlay></div>
+
+    <section class="testimonials-modal">
+
+      <button class="modal-close-btn" data-modal-close-btn aria-label="Tutup jendela">
+        <ion-icon name="close-outline"></ion-icon>
+      </button>
+
+      <div class="modal-img-wrapper">
+        <figure class="modal-avatar-box">
+          <img src="./assets/images/project-1.png" alt="Detail preview" width="120" data-modal-img>
+        </figure>
+      </div>
+
+      <div class="modal-content">
+        <h4 class="h3 modal-title" data-modal-title>Judul</h4>
+        <time datetime="" data-modal-date></time>
+        <p data-modal-text>Deskripsi lengkap konten...</p>
+
+        <div class="modal-btn-wrapper">
+          <a href="#" class="btn-primary modal-more-btn" data-modal-more-btn role="button">
+            <span>Lihat Selengkapnya</span>
+            <ion-icon name="arrow-forward-outline"></ion-icon>
+          </a>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+
+
+
+  <!--
+    - #TOAST NOTIFICATION (Feedback Pengiriman Pesan)
+  -->
+  <div class="toast-notification" data-toast>
+    <ion-icon name="checkmark-circle-outline"></ion-icon>
+    <span data-toast-msg>Pesan Anda berhasil dikirim! Terima kasih.</span>
+  </div>
 
 
 
